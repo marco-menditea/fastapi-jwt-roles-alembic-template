@@ -9,6 +9,8 @@ from sqlalchemy import pool
 
 from alembic import context
 from app.core.database import Base
+from app.modules.security.models import Usuario, Rol, UsuarioRol
+
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
 config = context.config
